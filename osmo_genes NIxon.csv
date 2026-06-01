@@ -1,0 +1,77 @@
+Gene ,Gene name,KO_ID,Adaptation
+betA,choline dehydrogenase,K00108,Compatible solute production
+depe,NAD/NADP-dependent betaine aldehyde dehydrogenase,K00130,Compatible solute production
+proC,pyrroline-5-carboxylate reductase,K00286,Compatible solute production
+bsmA,glycine/sarcosine N-methyltransferase,K18896,Compatible solute production
+SDMT,sarcosine/dimethyglycine N-methyltransferase,K18897,Compatible solute production
+treS,trehalose synthase/amylase,K05343,Compatible solute production
+ostA,trehalose´-6-phosphate synthase,K00697,Compatible solute production
+ostB,trehalose-6-phosphate phosphatase,K01087,Compatible solute production
+treA,"alpha,alpha-trehalase",K01194,Compatible solute production
+mltD,mannitol-1-phosphate 5-dehydrogenase,K00009,Compatible solute production
+putC,1-pyrroline-5-carboxylate-dehydrogenase 2,K00294,Compatible solute production
+glgA,Starch synthase,K00703,Compatible solute production
+glgC,Glucose-1-phosphate adnylyltransferase,K00975,Compatible solute production
+glgB,"GH13 (1,4-alpha-glucan branching enzyme)",K16149,Compatible solute production
+treX,Isoamylase,K01214,Compatible solute production
+treY,(1>4)-alpha-D-glucan 1-alpha-D-glucosylmutase,K06044,Compatible solute production
+treZ,Maltooligosyltrehalose trehalohydrolase,K01236,Compatible solute production
+lysC,Aspartate kinase,K00928,Compatible solute production
+asd,Aspartate-semialdehyde dehydrogenase,K00133,Compatible solute production
+ectB,Diaminobutyrate-2-oxoglutarate transaminase,K00836,Compatible solute production
+ectA,"L-2,4-diaminobutyric acid acetyltransferase",K06718,Compatible solute production
+ectC,L-ectoine synthase,K06720,Compatible solute production
+proB,glutamate 5-kinase,K00931,Compatible solute transport
+proA,gamma-glutamyl phosphate reductase,K00147,Compatible solute transport
+proP,proline/betaine transporter,K03762,Compatible solute transport
+proQ,proline/betaine (ProP effector),K03607,Compatible solute transport
+proV,glycine betiane/proline transport system ATP binding protein,K02000,Compatible solute transport
+proW,glycine betiane/proline betaine transport system permease protein,K02001,Compatible solute transport
+proX,glycine betiane/proline betaine binding periplasmic protein,K02002,Compatible solute transport
+ugpA,sn-glycerol-3-phosphate ABC transporter,K05814,Compatible solute transport
+ugpC,sn-glycerol-3-phosphate import ATP binding protein,K05816,Compatible solute transport
+ugpE,sn-glycerol 3-phospate transport system permease protein,K05815,Compatible solute transport
+thuE,"ABC transporter, substrate binding protein (Trehalose/maltose)",K10236,Compatible solute transport
+malK,trehalose/maltose import ATP binding protein,K10112,Compatible solute transport
+treB,PTS system trehalose-specific subunit EIIBC,"K02818, K02819",Compatible solute transport
+opuA,Osmoprotectant transport system ATP-binding protein,K05847,Compatible solute transport
+opuC ,Osmoprotectant transport system substrate-binding protein,K05845,Compatible solute transport
+opuBD,Osmoprotectant transport system permease protein,K05846,Compatible solute transport
+opuD ,Glycine betaine transporter,K05020,Compatible solute transport
+betT,Choline/glycine/proline betaine transport protein,K02168,Compatible solute transport
+grdI,betaine reductase complex component B subunit alpha,K21578,Compatible solute usage
+mdxK,maltose phosphorylase,K00691,Compatible solute usage
+glpV,glycerol transport system substrate binding protein,K17321,Compatible solute usage
+glpP,glycerol-3-phosphate responsive antiterminator ,K17322,Compatible solute usage
+glpQ,glycerolphosphoryl diester phosphodiesterase ,K17323,Compatible solute usage
+glpS,glycerol transport system ATP binding protein,K17324,Compatible solute usage
+glpT,glycerol-3-phosphate trasnporter,K17325,Compatible solute usage
+glpK,Glycerol kinase,K00864,Compatible solute usage
+glpA,3-phosphate dehydrogenase,K00111,Compatible solute usage
+glpB,3-phosphate dehydrogenase subunit B,K00112,Compatible solute usage
+glpC,3-phosphate dehydrogenase subunit C,K00113,Compatible solute usage
+gldA,Glycerol dehydrogenase,K00005,Compatible solute usage
+GPD1,glycerol-3-phosphate dehydrogenase (NAD+) ,K00006,Compatible solute usage
+hydB,NiFe hydrogenase large subunit ,K00437,Inorganic and gaseous energy sources
+hydA,NiFe hydrogenase small subunit,K18008,Inorganic and gaseous energy sources
+coxL,Aerobic carbon-monoxide dehydrogenase large subunit,K03520,Inorganic and gaseous energy sources
+coxM,Aerobic carbon-monoxide dehydrogenase medium subunit,K03519,Inorganic and gaseous energy sources
+coxS,Aerobic carbon-monoxide dehydrogenase small subunit,K03518,Inorganic and gaseous energy sources
+kdpD,2-component system OmpR family sensor histidine kinase D,K07646,Salt-in
+kdpE,2-component system OmpR family sensor histidine kinase E,K07667,Salt-in
+kdpF,K+transporting ATPase ATPase F chain,K01545,Salt-in
+kdpA,K+transporting ATPase ATPase A chain,K01546,Salt-in
+kdpB,K+transporting ATPase ATPase B chain,K01547,Salt-in
+kdpC,K+transporting ATPase ATPase C chain,K01548,Salt-in
+nhaC,Na+ :H+ antiporter,K03315,Salt-in
+mnhA,multicomponent Na+ :H+ antiporter subunit A,K05565,Salt-in
+mnhB,multicomponent Na+ :H+ antiporter subunit B,K05566,Salt-in
+mnhC,multicomponent Na+ :H+ antiporter subunit C,K05567,Salt-in
+mnhD,multicomponent Na+ :H+ antiporter subunit D,K05568,Salt-in
+mnhE,multicomponent Na+ :H+ antiporter subunit E,K05569,Salt-in
+mnhF,multicomponent Na+ :H+ antiporter subunit F,K05570,Salt-in
+mnhG,multicomponent Na+ :H+ antiporter subunit G,K05571,Salt-in
+"trkA, ktrA",trkA type sodium hydrogen exchanger,K03499,Salt-in
+"trkH, ktrB",trKH type K uptake,K03498,Salt-in
+SSS,Na+ symporter,K03307,Salt-in
+NhaA,NhaA Na+/H+ antiporter,K03313,Salt-in
